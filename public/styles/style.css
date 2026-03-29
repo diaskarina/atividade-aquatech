@@ -1,0 +1,190 @@
+/* Adicionar aqui toda a estilização criada para sua aplicação. */
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+
+.header {
+    background-color: black;
+    border-bottom: 3px solid aqua;
+    padding: 30px;
+}
+
+.container {
+    margin: 0 auto;
+}
+
+.titulo {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+    color: aqua;
+}
+
+.navbar {
+    display: flex;
+    justify-content: flex-end;
+    gap: 20px;
+    font-size: 15px;
+
+}
+
+.navbar a {
+    color: orange;
+    text-decoration: none;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bolder;
+    text-align: center;
+}
+
+.navbar li {
+    color: orange;
+    text-decoration: none;
+
+}
+
+.banner {
+    background-image: url("../assets/imgs/bg-jelly-fish-para-home.png");
+    min-height: 80vh;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    font-size: 50px;
+}
+
+.boxes {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: aliceblue;
+    gap: 50px;
+    padding: 40px;
+}
+
+.box {
+    text-align: center;
+    font-size: 20px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.box h4 {
+    color: rgb(241, 63, 93);
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.box img {
+    width: 100px;
+    margin-bottom: 15px;
+}
+
+span {
+    font-weight: bold;
+}
+
+.footer {
+    display: flex;
+    min-height: 20vh;
+    background-color: aqua;
+    justify-content: center;
+    align-items: center;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 15px;
+    color: white;
+}
+
+.cadastro {
+    background-image: url("../assets/imgs/bg-jelly-fish-para_outras_pags.png");
+    min-height: 90vh;
+     display: flex;             
+    align-items: center;      
+    justify-content: center;
+}
+
+.login{
+    background-image: url("../assets/imgs/bg-jelly-fish-para_outras_pags.png");
+    min-height: 90vh;
+     display: flex;             
+    align-items: center;      
+    justify-content: center;
+}
+
+.card {
+    border-radius: 20px;
+    background-color: rgb(219, 212, 212);
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    padding: 30px;
+    width: 600px;
+  height: auto;
+}
+
+.campo {
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight: 800;
+    font-size: 20px;
+    color: palevioletred;
+    text-align:inherit;
+
+}
+
+.card h2 {
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight: 800;
+    font-size: 30px;
+    color: palevioletred;
+    text-align: center;
+}
+
+input {
+    width: 90%;              
+    height: 45px;
+    background-color: #fff;
+    border-radius: 8px;
+    border: 2px solid aqua;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: black;
+    text-align: center;
+    display: block;      
+    margin: 0 auto;      
+}
+
+button {
+    width: 50%;
+    height: 40px;
+    background-color: rgb(255, 16, 56);
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 20px;
+    color: white;
+    font-weight: 700;
+    display: block;         
+    margin: 20px auto 0;  
+}
+
+.simulador {
+    min-height: 80vh; 
+    display: flex;
+    justify-content: center;
+    background-color: #f9f9f9; 
+}
+
+.simulador h2 {
+    color:palevioletred; 
+    font-size: 32px;
+    text-align: center;
+}
+
+.simulador p {
+    color: black;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-align: justify; 
+    padding: 10px;
+}
+
